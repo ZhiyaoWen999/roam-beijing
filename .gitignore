@@ -1,0 +1,7 @@
+assets/
+dist/
+inputs/
+*.blend*
+__pycache__/
+.DS_Store
+
