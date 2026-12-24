@@ -1,5 +1,9 @@
 # Roam Beijing · 漫游北京
 
+**[Play in English](https://zhiyaowen999.github.io/roam-beijing/?lang=en)** · **[中文试玩](https://zhiyaowen999.github.io/roam-beijing/?lang=zh)**
+
+[![Play Roam Beijing. A gameplay preview of six stops, from Kunming Lake at sunset to Simatai after dark.](roam-beijing.gif)](https://zhiyaowen999.github.io/roam-beijing/)
+
 What does Beijing look like from a rowboat at sunset?
 
 Start on Kunming Lake and steer through the ninth arch of the Seventeen-Arch Bridge. Then head to Mutianyu for a toboggan ride down the Great Wall, or make it rain in the Forbidden City and watch water pour from the carved stone dragons.
@@ -7,8 +11,6 @@ Start on Kunming Lake and steer through the ninth arch of the Seventeen-Arch Bri
 There are six places to explore. You can also row through the lotuses at Beihai Park, find courtyard No. 24 on Shijia Hutong, and follow the lanterns up the Great Wall at Simatai.
 
 Play in English or Chinese, right in your browser. Take the guided tour or explore at your own pace.
-
-![In-game view from the bow of a boat on Kunming Lake, facing the Seventeen-Arch Bridge at sunset](summer-palace.jpg)
 
 ## Play
 
